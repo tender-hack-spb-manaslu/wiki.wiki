@@ -4,6 +4,16 @@
 
 ## Заметки
 
+### От организаторов
+
+
+Регламент Портала, база знаний и инструкции. 
+
+https://zakupki.mos.ru/knowledgebase/main
+https://zakupki.mos.ru/knowledgebase/article/regulation/cms
+
+## Blazegraph
+
 SPARQL-сервер:
 + webui: https://tender-hack-spb-manaslu.aa13q.ru/
 + endpoint: https://tender-hack-spb-manaslu.aa13q.ru/bigdata/sparql
