@@ -1,6 +1,13 @@
 # In Russian
 
-Описание проекта
+Аннотация проекта.
+
+В рамках проекта разработан составной алгоритм, позволяющий выполнять семантический поиск по товарам исходной таблицы. Выполнена нормализация и обогащение данных, развернута база знаний, реализовано исправление опечаток, поиск по леммам и семантически близких слов. Система доступна для взаимодействия по публичному REST API, код предоставлен на github.
+
+## Презентация
+
++ [pdf](manaslu_at_tenderhack_spb.pdf)
++ [google slides](https://docs.google.com/presentation/d/18EQaocu2rmugvV64CA5XSdknimKnlm0LS5wX5eU3L8Y/edit?usp=sharing)
 
 ## Заметки
 
@@ -17,7 +24,7 @@ https://zakupki.mos.ru/knowledgebase/article/regulation/cms
 
 ## Blazegraph
 
-SPARQL-сервер:
+SPARQL-сервер [уже выключен]:
 + webui: https://tender-hack-spb-manaslu.aa13q.ru/
 + endpoint: https://tender-hack-spb-manaslu.aa13q.ru/bigdata/sparql
 
